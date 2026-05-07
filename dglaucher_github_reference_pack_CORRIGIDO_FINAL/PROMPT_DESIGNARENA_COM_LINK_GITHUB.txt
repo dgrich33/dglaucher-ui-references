@@ -1,0 +1,61 @@
+PROMPT DESIGNARENA — GATEWAY KINTSUGI AZURE COM LINK RAW
+
+Use este link como referência visual principal:
+COLE_AQUI_O_LINK_RAW_DA_IMAGEM_01_GATEWAY_KINTSUGI_AZURE
+
+Quero que você siga a direção visual dessa imagem e transforme em uma interface funcional real para o DgLaucher Beta 2.5.
+
+Tema oficial:
+Gateway Kintsugi Azure.
+
+Objetivo:
+Criar uma UI de aplicativo desktop/launcher/control hub, não uma landing page e não um site comum.
+
+A referência visual mostra:
+- tema claro premium;
+- azul, branco, dourado e cinza suave;
+- estética Kintsugi com rachaduras douradas;
+- aquarela azul;
+- koi fish sutis;
+- flores delicadas;
+- glassmorphism leve;
+- cards arredondados;
+- visual sereno, moderno, limpo e sofisticado.
+
+Use apenas módulos reais:
+Dashboard, Music Hub, Discord Central, AI Agent, Theme Engine, Wallpapers, Performance Hub, Quick Tools, Integrations, DG Vault, Profile, Diagnostics e Command Palette.
+
+Crie como app desktop moderno:
+- titlebar/topbar com aparência de janela real;
+- botões minimizar, maximizar/restaurar e fechar;
+- sidebar fixa;
+- busca central / Command Palette com Ctrl + K;
+- Dashboard principal;
+- status bar discreta;
+- cards com informações reais do launcher.
+
+Dashboard:
+- “Bem-vindo de volta, DgLaucher”;
+- cards de acesso rápido;
+- Agora Tocando com player compacto;
+- Atividade Recente;
+- Diagnóstico do Sistema;
+- status de Bot, Lavalink, Worker/API e Bridge.
+
+Animações:
+- koi fish com movimento sutil;
+- pétalas/flocos de aquarela flutuando;
+- rachaduras douradas com brilho leve;
+- cards levantando no hover;
+- glow azul/dourado suave;
+- transições suaves;
+- Command Palette com fade/blur;
+- mini player com pulso discreto.
+
+Regras:
+- não criar métricas falsas tipo SaaS;
+- não usar “1.2M users” ou “active users”;
+- não deixar parecer website;
+- listas grandes precisam de scroll interno;
+- caber em 1366x768 e 1920x1080;
+- manter visual premium, limpo e implementável.
